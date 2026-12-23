@@ -1,5 +1,6 @@
 # Arduino-ESP32-Superloop-Simulator-C-
 Super loop simulator of pressing the power button to make a light flash on/off. 
+Starting with my template from my programming II course. 
 
 A lightweight C++ console program that simulates how microcontrollers like the **ESP32** and **Arduino** handle multiple timed tasks simultaneously without using blocking delays (like `delay()`).
 
